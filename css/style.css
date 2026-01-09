@@ -1,0 +1,405 @@
+/* ==========================
+   GLOBAL STYLES
+========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: #F9FAFB;
+  color: #1E293B;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+header.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: #ffffff;
+  border-bottom: 1px solid #E2E8F0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header.navbar .logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #4F46E5;
+}
+
+header.navbar nav a {
+  margin-left: 22px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #334155;
+}
+
+header.navbar nav a:hover {
+  color: #4F46E5;
+}
+
+header.navbar nav a.btn {
+  background: #4F46E5;
+  color: #ffffff;
+  padding: 10px 22px;
+  border-radius: 8px;
+}
+
+header.navbar nav a.btn:hover {
+  background: #3730A3;
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+.hero {
+  text-align: center;
+  padding: 110px 20px;
+  background: linear-gradient(135deg, #4F46E5, #2563EB);
+  color: #ffffff;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 720px;
+  margin: 0 auto 34px;
+}
+
+.hero-btns button {
+  padding: 14px 30px;
+  margin: 0 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hero-btns .primary {
+  background: #FBBF24;
+  color: #1E293B;
+}
+
+.hero-btns .primary:hover {
+  background: #F59E0B;
+}
+
+.hero-btns .secondary {
+  background: transparent;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+}
+
+.hero-btns .secondary:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+/* ==========================
+   SECTION COMMON
+========================== */
+section {
+  padding: 90px 20px;
+}
+
+section h1,
+section h2 {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+section p.subtext {
+  text-align: center;
+  color: #64748B;
+  max-width: 720px;
+  margin: auto;
+}
+
+/* ==========================
+   CARD GRID (COMMON)
+========================== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 32px;
+  max-width: 1100px;
+  margin: 60px auto 0;
+}
+
+.card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 14px 40px rgba(0,0,0,0.08);
+  transition: 0.35s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* ==========================
+   FEATURES PAGE (ADVANCED)
+========================== */
+.features-page {
+  background: #F9FAFB;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 34px;
+  max-width: 1200px;
+  margin: 70px auto 0;
+}
+
+.feature-box {
+  background: #ffffff;
+  padding: 34px 30px;
+  border-radius: 20px;
+  box-shadow: 0 18px 45px rgba(0,0,0,0.08);
+  position: relative;
+  transition: 0.35s;
+}
+
+.feature-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 5px;
+  width: 100%;
+  background: linear-gradient(90deg, #4F46E5, #2563EB);
+}
+
+.feature-box:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 22px 60px rgba(79,70,229,0.18);
+}
+
+.feature-box .icon {
+  font-size: 2.6rem;
+  margin-bottom: 18px;
+}
+
+.feature-box h3 {
+  font-size: 1.35rem;
+  margin-bottom: 12px;
+}
+
+.feature-box p {
+  color: #475569;
+  line-height: 1.7;
+}
+
+/* ==========================
+   TESTIMONIALS
+========================== */
+.testimonials {
+  background: #EFF6FF;
+}
+
+.testimonials .card {
+  border-left: 5px solid #4F46E5;
+}
+
+.testimonials span {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+/* ==========================
+   PRICING PAGE
+========================== */
+.pricing-page {
+  text-align: center;
+}
+
+.pricing-subtext {
+  color: #64748B;
+  font-size: 1.1rem;
+  margin-bottom: 50px;
+}
+
+.pricing-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.pricing-card {
+  background: #ffffff;
+  padding: 38px 28px;
+  border-radius: 20px;
+  box-shadow: 0 18px 45px rgba(0,0,0,0.1);
+  position: relative;
+  transition: 0.35s;
+}
+
+.pricing-card:hover {
+  transform: translateY(-12px);
+}
+
+.pricing-card h3 {
+  font-size: 1.4rem;
+}
+
+.price {
+  font-size: 2.5rem;
+  color: #4F46E5;
+  margin: 18px 0;
+}
+
+.price span {
+  font-size: 1rem;
+  color: #64748B;
+}
+
+.pricing-card ul {
+  list-style: none;
+  text-align: left;
+  margin: 28px 0;
+}
+
+.pricing-card ul li {
+  margin-bottom: 12px;
+}
+
+.pricing-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  background: #E5E7EB;
+}
+
+.pricing-btn:hover {
+  background: #CBD5E1;
+}
+
+.primary-btn {
+  background: #4F46E5;
+  color: #ffffff;
+}
+
+.primary-btn:hover {
+  background: #3730A3;
+}
+
+.popular {
+  border: 2px solid #4F46E5;
+}
+
+.badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #4F46E5;
+  color: #ffffff;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+footer {
+  background: #1E293B;
+  color: #ffffff;
+  text-align: center;
+  padding: 26px 10px;
+  font-size: 0.9rem;
+}
+
+/* ==========================
+   ANIMATIONS
+========================== */
+.hidden {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.7s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+@media (max-width: 768px) {
+  header.navbar {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-btns button {
+    margin-bottom: 12px;
+  }
+}
+/* ==========================
+   SIMPLE PRICING FIX
+========================== */
+
+.pricing-preview {
+  text-align: center;
+  padding: 80px 20px;
+  background: #ffffff;
+}
+
+.pricing-preview h2 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #1E293B;
+}
+
+.pricing-link {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #4F46E5;
+  border: 2px solid #4F46E5;
+  transition: all 0.3s ease;
+}
+
+.pricing-link:hover {
+  background: #4F46E5;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(79,70,229,0.3);
+}
+
