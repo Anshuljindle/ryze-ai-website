@@ -1,20 +1,26 @@
-# Get-Ryze.ai Website Redesign
+# Ryze AI Website 🚀
 
-## Objective
-Redesign of Get-Ryze.ai website to improve visual appeal, UX, and clarity.
+A modern AI startup landing website built using **HTML, CSS, and JavaScript**.
 
-## Design Approach
-- Clean and modern AI-focused UI
-- Clear CTAs like Get Started & Book a Demo
-- Modular reusable sections
+## 🔥 Features
+- Responsive landing page
+- Modern UI design
+- Feature highlights
+- Pricing section
+- GitHub Pages deployment
 
-## Pages
-- Homepage
+## 🛠️ Tech Stack
+- HTML5
+- CSS3
+- JavaScript
+
+## 🌐 Live Demo
+https://anshuljindle.github.io/ryze-ai-website/
+
+## 📂 Pages
+- Home
 - Features
 - Pricing
 
-## Tech Stack
-HTML, CSS, JavaScript
-
-## Live Demo
-(Add your deployed link here)
+## 👤 Author
+**Anshul Jindal**
